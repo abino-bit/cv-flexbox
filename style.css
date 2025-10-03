@@ -1,0 +1,187 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    background: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+
+
+}
+.container
+{
+    position: relative;
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 1000px;
+    background: #fff;
+    margin: 50px;
+}
+
+.Sidebar
+{
+    background-color: rgb(6, 51, 66);
+    width: 30%;
+    padding: 40px;
+    position: relative;
+    background: #003147;
+
+
+}
+.profileText
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2)   ;
+    color: #fff;
+    font-size: 1.5em;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.4em;
+}
+.name{
+    font-weight: 400;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 0.8em;
+    opacity: 0.7;
+    color: #999;
+    font-weight: bold;
+    font-weight: 700;
+}
+.profileImage.img
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.profileText span
+{
+    font-size: 0.8em;
+    font-weight: 300;
+    text-transform: lowercase;
+
+
+}
+.profileImage
+{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+.contactInfo
+{
+    padding: 40px;
+
+}
+.contactInfo ul
+{
+    position: relative;
+
+}
+.contactInfo ul li
+{
+    position: relative;
+    list-style: none;
+    margin: 10px 0;
+    cursor: pointer;
+
+
+}
+.contactInfo ul li .icon
+{
+    display: inline-block;
+    width: 30px;
+    font-size: 18px;
+    color: #03a9f4;
+}
+.contactInfo ul li span
+{
+    color: #fff;
+    font-weight: 300;
+    
+}
+.contactInfo .title
+{
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+
+}
+.rightside
+{
+    background-color: rgb(145, 92, 92);
+    width: 70%;
+    padding: 40px;
+}
+.rightside .about
+{
+    position: relative;
+    margin-bottom: 40px;
+}
+.rightside .about h2
+{
+    color: #003147;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+.education
+{
+    position: relative;
+    margin-bottom: 40px;
+}
+.box{
+    position: relative;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 768px)
+{
+    .container
+    {
+        flex-direction: column;
+        margin: 20px;
+        min-height: auto;
+    }
+    .Sidebar
+    {
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+    }
+    .rightside
+    {
+        width: 100%;
+        padding: 20px;
+    }
+    .profileImage
+    {
+        margin: 0 auto;
+    }
+}
+
+
